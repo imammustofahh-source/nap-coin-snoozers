@@ -1,4 +1,4 @@
-"""Memecoin pitch: $NAP pumps only while you sleep."""
+"""Memecoin pitch entry: $NAP pumps only while you sleep."""
 
 import os
 from pathlib import Path
